@@ -22,6 +22,8 @@ I built it to learn how phishing analysis actually works, and to have something 
 
 ## Quick start
 
+![PhishFloat CLI banner and local Ollama AI scan progress indicator](assets/runner.png)
+
 Requirements: Python 3.12 or newer and [uv](https://docs.astral.sh/uv/).
 
 ```bash
