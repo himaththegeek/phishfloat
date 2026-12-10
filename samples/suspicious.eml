@@ -1,0 +1,95 @@
+Return-Path: <bounce@mail-relay-provider.example>
+Received: from relay7.mail-relay-provider.example (relay7.mail-relay-provider.example [192.0.2.88])
+        by mx.example.org (Postfix) with ESMTPS id 71AA90D12
+        for <accounts@example.org>; Sat, 05 Dec 2026 16:02:44 +0000 (UTC)
+Authentication-Results: mx.example.org;
+        dkim=pass header.d=mail-relay-provider.example header.s=k2026;
+        spf=pass smtp.mailfrom=bounce@mail-relay-provider.example;
+        dmarc=none header.from=fabrikam-supplies.example
+From: "Fabrikam Accounts" <billing@fabrikam-supplies.example>
+Reply-To: "Fabrikam Payments" <payments@fabrikam-supplies.example>
+To: accounts@example.org
+Subject: Invoice INV-2026-1187 overdue - updated payment details attached
+Date: Sat, 05 Dec 2026 16:02:40 +0000
+Message-ID: <inv-1187.20261205@mail-relay-provider.example>
+MIME-Version: 1.0
+X-Sample-Notice: Harmless test fixture for PhishFloat. All names, domains and addresses are fictional.
+Content-Type: multipart/mixed; boundary="=_mixed_boundary"
+
+--=_mixed_boundary
+Content-Type: multipart/alternative; boundary="=_alt_boundary"
+
+--=_alt_boundary
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Hello,
+
+Our records show that invoice INV-2026-1187 for 4,820.00 is now 14 days past
+its due date. A copy of the invoice is attached, and you can also view it on
+our customer portal:
+
+https://portal.fabrikam-supplies.example/invoices/1187
+
+INVOICE SUMMARY
+
+  Invoice number:   INV-2026-1187
+  Issue date:       20 November 2026
+  Due date:         21 November 2026
+  Description:      Office supplies, quarterly order (see attachment)
+  Amount due:       4,820.00
+  Late fee:         120.00 if not paid by 10 December
+
+IMPORTANT NOTICE ABOUT PAYMENT DETAILS
+
+We have recently changed our banking provider. Please use the NEW account
+details in the attached document for this and all future payments. Payments
+sent to the old account will not be credited, and we cannot guarantee a refund.
+
+If you have already paid, please reply with the payment reference so we can
+update our records. For any questions about this invoice, contact our payments
+team using the Reply-To address on this message.
+
+Kind regards,
+Accounts Receivable
+Fabrikam Supplies (a fictional company created for software testing)
+
+--=_alt_boundary
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+<html>
+<body style="font-family: Arial, sans-serif">
+<p>Hello,</p>
+<p>Our records show that invoice <b>INV-2026-1187</b> for <b>4,820.00</b> is now 14 days past its due date. A copy of the invoice is attached, and you can also
+<a href="https://portal.fabrikam-supplies.example/invoices/1187">view it on our customer portal</a>.</p>
+
+<h3>Invoice summary</h3>
+<table border="1" cellpadding="6">
+  <tr><td>Invoice number</td><td>INV-2026-1187</td></tr>
+  <tr><td>Issue date</td><td>20 November 2026</td></tr>
+  <tr><td>Due date</td><td>21 November 2026</td></tr>
+  <tr><td>Description</td><td>Office supplies, quarterly order (see attachment)</td></tr>
+  <tr><td>Amount due</td><td>4,820.00</td></tr>
+  <tr><td>Late fee</td><td>120.00 if not paid by 10 December</td></tr>
+</table>
+
+<h3>Important notice about payment details</h3>
+<p>We have recently changed our banking provider. Please use the <b>new account details</b> in the attached document for this and all future payments. Payments sent to the old account will not be credited, and we cannot guarantee a refund.</p>
+<p>If you have already paid, please reply with the payment reference so we can update our records. For any questions about this invoice, contact our payments team using the Reply-To address on this message.</p>
+
+<p>Kind regards,<br>Accounts Receivable<br>Fabrikam Supplies (a fictional company created for software testing)</p>
+</body>
+</html>
+
+--=_alt_boundary--
+
+--=_mixed_boundary
+Content-Type: application/octet-stream; name="Invoice_INV-2026-1187.pdf.exe"
+Content-Disposition: attachment; filename="Invoice_INV-2026-1187.pdf.exe"
+Content-Transfer-Encoding: base64
+
+VGhpcyBpcyBhIGhhcm1sZXNzIHRleHQgZmlsZSB1c2VkIHRvIHRlc3QgUGhpc2hGbG9hdC4gSXQg
+aXMgbm90IGEgcHJvZ3JhbS4K
+
+--=_mixed_boundary--

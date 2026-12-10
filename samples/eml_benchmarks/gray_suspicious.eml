@@ -1,0 +1,37 @@
+Return-Path: <mailer@thirdparty-billing-hub.example>
+Delivered-To: accounts@example.org
+Received: from relay1.thirdparty-billing-hub.example (relay1.thirdparty-billing-hub.example [198.51.100.210])
+	by mx.example.org with ESMTPS id susp112233
+	for <accounts@example.org>; Mon, 07 Dec 2026 11:30:00 +0000
+Authentication-Results: mx.example.org;
+	spf=pass (mx.example.org: domain of mailer@thirdparty-billing-hub.example designates 198.51.100.210 as permitted sender) smtp.mailfrom=mailer@thirdparty-billing-hub.example;
+	dkim=pass header.d=thirdparty-billing-hub.example header.s=k1;
+	dmarc=fail (p=NONE) header.from=northstar-logistics.example
+From: "Northstar Logistics Billing" <billing@northstar-logistics.example>
+To: <accounts@example.org>
+Subject: Updated Remittance Statement - INV-2026-884
+Date: Mon, 07 Dec 2026 11:29:55 +0000
+Message-ID: <5544332211@thirdparty-billing-hub.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="mixed_inv_boundary"
+
+--mixed_inv_boundary
+Content-Type: text/plain; charset="UTF-8"
+
+Hi Team,
+
+Please find attached our updated remittance statement (INV-2026-884) reflecting our new bank routing details for December settlements.
+
+Let us know once scheduled.
+
+Thanks,
+Billing Department
+Northstar Logistics
+
+--mixed_inv_boundary
+Content-Type: application/zip; name="INV-2026-884_Statement.zip"
+Content-Disposition: attachment; filename="INV-2026-884_Statement.zip"
+Content-Transfer-Encoding: base64
+
+UEsDBAoAAAAAAIdO41gAAAAAAAAAAAAAAAAJAAAAaW52b2ljZS8KUEsFBgAAAAABAAEAOAAAACcAAAAAAA==
+--mixed_inv_boundary--

@@ -1,0 +1,40 @@
+Return-Path: <bounce-99281@mail.contosogardens.example>
+Delivered-To: himath@example.org
+Received: from mta42.mail.contosogardens.example (mta42.mail.contosogardens.example [198.51.100.42])
+	by mx.example.org with ESMTPS id abc123def456
+	for <himath@example.org>; Mon, 07 Dec 2026 09:15:22 +0000
+Authentication-Results: mx.example.org;
+	spf=pass (mx.example.org: domain of bounce-99281@mail.contosogardens.example designates 198.51.100.42 as permitted sender) smtp.mailfrom=bounce-99281@mail.contosogardens.example;
+	dkim=pass header.d=contosogardens.example header.s=s2026 header.b=k9LmN2pQ;
+	dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=contosogardens.example
+From: "Contoso Gardens" <newsletter@contosogardens.example>
+To: "Valued Reader" <reader@example.org>
+Subject: Winter Pruning Guide + 20% Off Heirloom Bulbs
+Date: Mon, 07 Dec 2026 09:15:20 +0000
+Message-ID: <20261207091520.99281@mail.contosogardens.example>
+List-Unsubscribe: <https://click.contosogardens.example/unsub?token=eyJ1c2VyIjoicmVhZGVyIn0=>
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="boundary_winter_2026"
+
+--boundary_winter_2026
+Content-Type: text/plain; charset="UTF-8"
+
+Hello Reader,
+
+Prepare your beds before the first frost hits. Read our full winter pruning checklist here:
+https://click.contosogardens.example/track/c?u=aHR0cHM6Ly93d3cuY29udG9zb2dhcmRlbnMuZXhhbXBsZS9ndWlkZXMvd2ludGVy
+
+Don't want these seasonal tips? Unsubscribe anytime:
+https://click.contosogardens.example/unsub?token=eyJ1c2VyIjoicmVhZGVyIn0=
+
+--boundary_winter_2026
+Content-Type: text/html; charset="UTF-8"
+
+<html>
+<body>
+  <p>Hello Reader,</p>
+  <p>Prepare your beds before the first frost hits. <a href="https://click.contosogardens.example/track/c?u=aHR0cHM6Ly93d3cuY29udG9zb2dhcmRlbnMuZXhhbXBsZS9ndWlkZXMvd2ludGVy">Read our full winter pruning checklist</a>.</p>
+  <p><small><a href="https://click.contosogardens.example/unsub?token=eyJ1c2VyIjoicmVhZGVyIn0=">Unsubscribe from this list</a></small></p>
+</body>
+</html>
+--boundary_winter_2026--

@@ -1,0 +1,30 @@
+Return-Path: <receipts@acme-cloud.example>
+Delivered-To: alex@example.org
+Received: from mail.acme-cloud.example (mail.acme-cloud.example [198.51.100.15])
+	by mx.example.org with ESMTPS id rcp882190
+	for <alex@example.org>; Mon, 07 Dec 2026 10:00:00 +0000
+Authentication-Results: mx.example.org;
+	spf=pass (mx.example.org: domain of receipts@acme-cloud.example designates 198.51.100.15 as permitted sender) smtp.mailfrom=receipts@acme-cloud.example;
+	dkim=pass header.d=acme-cloud.example header.s=default;
+	dmarc=pass (p=REJECT) header.from=acme-cloud.example
+From: "Acme Cloud" <receipts@acme-cloud.example>
+Reply-To: <support@acme-cloud.example>
+To: <alex@example.org>
+Subject: Payment Receipt for December 2026
+Date: Mon, 07 Dec 2026 10:00:00 +0000
+Message-ID: <20261207100000.4412@acme-cloud.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hi Alex,
+
+Thank you for your payment of $12.00 USD for your Acme Cloud Starter plan. No action is required from you.
+
+Invoice ID: INV-2026-1207
+Status: Paid in full
+
+You can view your billing history anytime at:
+https://acme-cloud.example/billing
+
+Regards,
+Acme Cloud Support

@@ -1,0 +1,158 @@
+Return-Path: <bounce@contosogardens.example>
+Received: from mail-out.contosogardens.example (mail-out.contosogardens.example [203.0.113.25])
+        by mx.example.org (Postfix) with ESMTPS id 4F2A1C0B7
+        for <reader@example.org>; Sun, 06 Dec 2026 08:14:02 +0000 (UTC)
+Received: from app01.internal.contosogardens.example (app01.internal.contosogardens.example [10.0.4.17])
+        by mail-out.contosogardens.example (Postfix) with ESMTP id 9B31D2210
+        for <reader@example.org>; Sun, 06 Dec 2026 08:14:00 +0000 (UTC)
+Authentication-Results: mx.example.org;
+        dkim=pass header.d=contosogardens.example header.s=s1;
+        spf=pass smtp.mailfrom=bounce@contosogardens.example;
+        dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=contosogardens.example
+From: Contoso Gardens <news@contosogardens.example>
+Reply-To: Contoso Gardens <hello@contosogardens.example>
+To: Reader <reader@example.org>
+Subject: Your December garden newsletter: pruning, bulbs and a winter checklist
+Date: Sun, 06 Dec 2026 08:14:00 +0000
+Message-ID: <20261206081400.9B31D2210@contosogardens.example>
+List-Unsubscribe: <https://www.contosogardens.example/unsubscribe?id=reader-0042>
+MIME-Version: 1.0
+X-Sample-Notice: Harmless test fixture for PhishFloat. All names, domains and addresses are fictional.
+Content-Type: multipart/alternative; boundary="=_newsletter_boundary"
+
+--=_newsletter_boundary
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Hello from Contoso Gardens!
+
+December is a quiet month in the garden, but it is far from idle. This issue
+covers the three jobs that make the biggest difference over winter, plus a
+checklist you can print and stick on the shed door.
+
+1. PRUNING WHILE THE PLANTS SLEEP
+
+Most deciduous shrubs and fruit trees are dormant now, which makes it the best
+time to prune. Start by removing anything dead, damaged or diseased. Then look
+for branches that cross or rub against each other and take out the weaker one.
+Always cut just above an outward facing bud, at a slight angle, so rain runs
+off the cut instead of sitting on it.
+
+Please leave spring flowering shrubs such as lilac and forsythia alone until
+after they bloom, or you will cut off this year's flowers.
+
+Our full illustrated pruning guide is here:
+https://www.contosogardens.example/blog/winter-pruning
+
+2. PLANTING BULBS BEFORE THE GROUND FREEZES
+
+If you still have tulip or daffodil bulbs in the bag, there is time. Plant them
+about three times as deep as the bulb is tall, pointed end up, and water them
+in once. Squirrels are the usual problem, so a layer of chicken wire under the
+mulch is a cheap and effective deterrent.
+
+Bulb planting depth chart:
+https://www.contosogardens.example/guides/bulb-depth
+
+3. PROTECTING POTS AND TENDER PLANTS
+
+Terracotta cracks when water freezes inside it. Lift pots onto feet or bricks
+so they drain, and move anything frost tender into a porch or garage. A layer
+of horticultural fleece over young evergreens is enough for most winters.
+
+WINTER CHECKLIST
+
+  [ ] Clean and oil your secateurs and loppers
+  [ ] Rake leaves off the lawn and add them to the compost or leaf mould bin
+  [ ] Check stakes and ties on young trees before the winter winds
+  [ ] Top up bird feeders and keep a bowl of fresh water out
+  [ ] Order seed catalogues and plan next year's vegetable beds
+  [ ] Drain hoses and switch off outdoor taps
+
+READER QUESTION OF THE MONTH
+
+"Can I still divide my hostas?" asked Marguerite from Hillcrest. Yes, but wait
+for a mild day. Lift the clump, split it with a sharp spade, replant at the
+same depth and water well. You will get the best results in early spring, so
+treat a December division as a bonus.
+
+EVENTS
+
+  Saturday 12 December, 10:00  Winter wreath workshop at our Hillcrest store
+  Saturday 19 December, 14:00  Bird box building for families
+  Sunday 3 January, 11:00      Seed swap and tea
+
+Book a place or see the full programme:
+https://www.contosogardens.example/events
+
+Thank you for reading, and happy gardening.
+
+The Contoso Gardens team
+
+--
+You are receiving this because you subscribed on our website.
+Unsubscribe: https://www.contosogardens.example/unsubscribe?id=reader-0042
+Contoso Gardens, 12 Orchard Lane, Hillcrest (a fictional address)
+
+--=_newsletter_boundary
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+<html>
+<head>
+<style>
+  body { font-family: Georgia, serif; color: #2b2b2b; }
+  h2 { color: #2f6b3a; }
+  .box { background: #f3f7f2; padding: 12px; }
+</style>
+</head>
+<body>
+<h1>Contoso Gardens</h1>
+<p>Hello from Contoso Gardens!</p>
+<p>December is a quiet month in the garden, but it is far from idle. This issue covers the three jobs that make the biggest difference over winter, plus a checklist you can print and stick on the shed door.</p>
+
+<h2>1. Pruning while the plants sleep</h2>
+<p>Most deciduous shrubs and fruit trees are dormant now, which makes it the best time to prune. Start by removing anything dead, damaged or diseased. Then look for branches that cross or rub against each other and take out the weaker one. Always cut just above an outward facing bud, at a slight angle, so rain runs off the cut instead of sitting on it.</p>
+<p>Please leave spring flowering shrubs such as lilac and forsythia alone until after they bloom, or you will cut off this year's flowers.</p>
+<p><a href="https://www.contosogardens.example/blog/winter-pruning">Read the full pruning guide</a></p>
+
+<h2>2. Planting bulbs before the ground freezes</h2>
+<p>If you still have tulip or daffodil bulbs in the bag, there is time. Plant them about three times as deep as the bulb is tall, pointed end up, and water them in once. Squirrels are the usual problem, so a layer of chicken wire under the mulch is a cheap and effective deterrent.</p>
+<p><a href="https://www.contosogardens.example/guides/bulb-depth">https://www.contosogardens.example/guides/bulb-depth</a></p>
+
+<h2>3. Protecting pots and tender plants</h2>
+<p>Terracotta cracks when water freezes inside it. Lift pots onto feet or bricks so they drain, and move anything frost tender into a porch or garage. A layer of horticultural fleece over young evergreens is enough for most winters.</p>
+
+<div class="box">
+<h3>Winter checklist</h3>
+<ul>
+  <li>Clean and oil your secateurs and loppers</li>
+  <li>Rake leaves off the lawn and add them to the compost or leaf mould bin</li>
+  <li>Check stakes and ties on young trees before the winter winds</li>
+  <li>Top up bird feeders and keep a bowl of fresh water out</li>
+  <li>Order seed catalogues and plan next year's vegetable beds</li>
+  <li>Drain hoses and switch off outdoor taps</li>
+</ul>
+</div>
+
+<h2>Reader question of the month</h2>
+<p><em>"Can I still divide my hostas?"</em> asked Marguerite from Hillcrest. Yes, but wait for a mild day. Lift the clump, split it with a sharp spade, replant at the same depth and water well. You will get the best results in early spring, so treat a December division as a bonus.</p>
+
+<h2>Events</h2>
+<table>
+  <tr><td>Saturday 12 December, 10:00</td><td>Winter wreath workshop at our Hillcrest store</td></tr>
+  <tr><td>Saturday 19 December, 14:00</td><td>Bird box building for families</td></tr>
+  <tr><td>Sunday 3 January, 11:00</td><td>Seed swap and tea</td></tr>
+</table>
+<p><a href="https://www.contosogardens.example/events">Book a place or see the full programme</a></p>
+
+<p>Thank you for reading, and happy gardening.<br>The Contoso Gardens team</p>
+
+<hr>
+<p style="font-size: 11px">You are receiving this because you subscribed on our website.
+<a href="https://www.contosogardens.example/unsubscribe?id=reader-0042">Unsubscribe</a><br>
+Contoso Gardens, 12 Orchard Lane, Hillcrest (a fictional address)</p>
+</body>
+</html>
+
+--=_newsletter_boundary--

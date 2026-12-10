@@ -1,0 +1,27 @@
+Return-Path: <ceo-office@acme-corp-holdings.example>
+Delivered-To: finance@acmecorp.example
+Received: from mail-out.acme-corp-holdings.example (mail-out.acme-corp-holdings.example [203.0.113.88])
+	by mx.acmecorp.example with ESMTPS id bec987xyz654
+	for <finance@acmecorp.example>; Mon, 07 Dec 2026 14:42:10 +0000
+Authentication-Results: mx.acmecorp.example;
+	spf=pass (mx.acmecorp.example: domain of ceo-office@acme-corp-holdings.example designates 203.0.113.88 as permitted sender) smtp.mailfrom=ceo-office@acme-corp-holdings.example;
+	dkim=pass header.d=acme-corp-holdings.example header.s=default;
+	dmarc=pass (p=NONE) header.from=acme-corp-holdings.example
+From: "David Vance (CEO)" <ceo-office@acme-corp-holdings.example>
+Reply-To: <dvance.private.exec@webmail-free.example>
+To: <finance@acmecorp.example>
+Subject: Confidential - Urgent Wire Transfer Before 4 PM
+Date: Mon, 07 Dec 2026 14:42:08 +0000
+Message-ID: <771239812@acme-corp-holdings.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Are you at your desk?
+
+I am currently in a closed-door board acquisition meeting and cannot take phone calls. We need to settle a confidential retainer invoice of $24,500 USD before the banking cutoff at 4:00 PM today so the deal does not stall.
+
+Reply directly to this email with our current operating account balance and I will send you the beneficiary wire instructions. Keep this strictly between us until the public announcement tomorrow.
+
+Sent from my iPhone
+David Vance
+Chief Executive Officer
