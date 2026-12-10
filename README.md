@@ -2,6 +2,8 @@
 
 > scan the bait before you bite
 
+![PhishFloat CLI banner and email inspection panels](assets/checks.png)
+
 PhishFloat is a command line tool that triages suspicious emails. Give it a `.eml` file (or a folder of them) and it checks the headers, the sender authentication and the links, scores the risk, asks a local AI model for a second opinion, saves everything to a database, and can export a defanged PDF report.
 
 I built it to learn how phishing analysis actually works, and to have something that runs on a laptop without sending anyone's email to a cloud service. It is a learning and portfolio project, not a replacement for a proper email security gateway.
@@ -90,11 +92,15 @@ Score: 100/100   Risk: HIGH
 - www[.]northwind-bank[.]example/help -> hxxp://northwind-help-desk[.]invalid/chat (+40)
 ```
 
-Batch scan of the three main samples:
+![PhishFloat risk score and local Ollama AI overview output](assets/ai-verdict.png)
+
+Batch scan of the benchmark samples (`samples/eml_benchmarks/`):
 
 ```text
-3 scanned: 1 high, 1 suspicious, 1 low, 0 error(s)
+5 scanned: 2 high, 2 suspicious, 1 low, 0 error(s)
 ```
+
+![PhishFloat batch scan summary table](assets/batch.png)
 
 ## How the score works
 
@@ -133,6 +139,8 @@ Every run creates new records, so scanning the same file twice gives two entries
 ```bash
 uv run phishfloat report 3 --pdf report3.pdf
 ```
+
+![Exported defanged PDF report](assets/pdf.png)
 
 The PDF defangs anything that came from the email: `http` becomes `hxxp`, dots become `[.]` and `@` becomes `[@]`. The SHA256 is printed in a monospace font and left untouched so it can be copied exactly. PDF generation uses the bundled `NotoSerifNerdFontPropo-Regular.ttf` font (SIL Open Font License), configured in `src/phishfloat/pdf.py`.
 
